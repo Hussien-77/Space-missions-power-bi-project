@@ -27,10 +27,10 @@ It provides insights into launch statistics, agencies, success rates, and missio
 
 ## 📂 Project Structure
 Space-Missions/
-│── Images/ # Screenshots & previews
+│── Images/  Screenshots & previews
 │ └── space_missions_dashboard.png
-│── README.md # Project documentation
-│── [Your .pbix file here] # Power BI dashboard file
+│── README.md  Project documentation
+│── [.pbix file here]  Power BI dashboard file
 
 
 ---
